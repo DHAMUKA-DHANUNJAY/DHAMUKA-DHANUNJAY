@@ -14,9 +14,10 @@
   &nbsp;&nbsp;&nbsp;&nbsp;
 
   <a href="https://www.linkedin.com/search/results/people/?keywords=Dhanunjay%20Dhamuka" target="_blank">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
-         width="45" height="45" alt="LinkedIn"/>
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
+       width="45" height="45" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
   &nbsp;&nbsp;&nbsp;&nbsp;
 
   <a href="https://github.com/DHAMUKA-DHANUNJAY" target="_blank">
